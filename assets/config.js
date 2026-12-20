@@ -10,5 +10,5 @@ window.APP_CONFIG = {
   supportEmail: "support@petermcdonald.co.uk",
   appStoreUrl: "#",
   primaryColor: "#5b5ce2",
-  updatedAt: "November 26, 2026"
+  updatedAt: "December 20, 2026"
 };
